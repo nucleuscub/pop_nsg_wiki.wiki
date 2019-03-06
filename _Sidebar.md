@@ -1,4 +1,4 @@
-# [EEGLAB on NSG](home)
+# [EEGLAB on NSG]
 -[EEGLAB on NSG](Home)
 
 -[Registering at NSG](Registering-at-NSG)
