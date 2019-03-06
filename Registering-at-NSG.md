@@ -1,0 +1,1 @@
+Here we describe the process of registering in NSG and obtaining the credentials to allow you to submit a task to NSG.
