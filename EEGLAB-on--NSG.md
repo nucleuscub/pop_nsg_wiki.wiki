@@ -1,4 +1,4 @@
-#EEGLAB on NSG
+# EEGLAB on NSG
 An Open EEGLAB Portal to High-Performance Computing: As of late 2018, EEGLAB scripts may now be run on high-performance computing resources via the freely available Neuroscience Gateway Portal to the NSF-sponsored [Comet supercomputer](https://ucsdnews.ucsd.edu/pressrelease/sdsc_to_double_comet_supercomputers_graphic_processor_count/) of the [San Diego Supercomputer Center](https://sdsc.edu/). The home page of the Neuroscience Gateway is shown on the right. NSG accounts are free and are not limited to US users, but the portal may only be used for non-commercial purposes (see the NSG Terms of Use).
 
 NSG1.png
