@@ -34,7 +34,7 @@ The EEGLAB script (test.m) in this upload file is shown below ( try minor altera
 Now create a new NSG task. To do this, click on the "Task" tab and select, "Create new task." Click on, "Select input data" and select the zip file you have uploaded above. Click on "Select tool" and select "EEGLAB".
 
 <center>
-<img src="docs/img/500px-NSG4.png" alt="drawing" width="500"/>
+<img src="https://github.com/nucleuscub/pop_nsg_wiki/blob/master/docs/img/500px-NSG4.png" alt="drawing" width="500"/>
 </center>
 
 Then click on "Select parameters". Enter the name of your script. This script must be at the root (top) folder of your zip archive. You may also (optionally) change other NSG settings on this page.
