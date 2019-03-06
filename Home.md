@@ -7,5 +7,5 @@ Like all (except personal!) supercomputers, Comet typically runs jobs in batch m
 To read a most recent detailed overview of the Open EEGLAB Portal, browse a [conference paper submitted the IEEE/EMBS Neural Engineering Conference](https://sccn.ucsd.edu/~scott/pdf/Delorme_Open_EEGLAB_Portal_NER18.pdf) in San Francisco (March, 2019).
 
 <center>
-<img src="/docs/img/nsg_mainpage.jpg" alt="drawing" width="500"/>
+<img src="https://github.com/nucleuscub/pop_nsg_wiki/blob/master/docs/img/nsg_mainpage.jpg" alt="drawing" width="500"/>
 </center>
