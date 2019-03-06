@@ -11,7 +11,7 @@
 
 # Demos
 * [List of Demos](#Demos)
-* [Demo 1: Creating and managing a job from pop_nsg GUI](#Demo-1:-Creating-and-managing-a-job-from-pop_nsg-GUI)
-* [Demo 2: Creating and managing a job using  EEGLABommand line tools](#Demo-2:-Creating-and-managing-a-job-using-pop_nsg-command-line-tool)
-* [Demo 3: Using pop_nsg command line tools in your EEGLAB plugin](#Demo-3:-Using-pop_nsg-command-line-tools-in-your-EEGLAB-plugin)
+* [Demo 1: Creating and managing a job from pop_nsg GUI](Creating-and-managing-a-job-from-pop_nsg-GUI)
+* [Demo 2: Creating and managing a job using  EEGLAB command line tools](Creating-and-managing-a-job-using-pop_nsg-command-line-tool)
+* [Demo 3: Using pop_nsg command line tools in your EEGLAB plugin](Using-pop_nsg-command-line-tools-in-your-EEGLAB-plugin)
 
