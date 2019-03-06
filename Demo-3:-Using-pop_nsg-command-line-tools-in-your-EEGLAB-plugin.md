@@ -1,0 +1,1 @@
+Here we show an example on how to integrate and use pop_nsg command line tools to bring HPC to your EEGLAB plugin.
