@@ -1,19 +1,6 @@
-There will be two approaches to using the Open EEGLAB Portal: either, through its NSG web interface (http://www.NSGportal.org), or by making use of the NSG command line RESTful interface (NSG-R). This section describes use of the web interface.
+There will be two approaches to using the Open EEGLAB Portal: either, through its NSG web interface (http://www.NSGportal.org), or by making use of the NSG command line RESTful interface (NSG-R). This section describes the use of the web interface.
 
-The first step to using the Open EEGLAB Portal is to create an NSG account HERE (or by clicking on "Register account" on the NSG home page).
-
-<center>
-<img src="https://github.com/nucleuscub/pop_nsg_wiki/blob/master/docs/img/500px-NSG11.png" alt="drawing" width="500"/>
-</center>
-
-After your account is approved by the NSG team (typically within 2 days), the second step is to enter your NSG user credentials HERE (else select, "Access NSG portal" on the [NSG home page](http://www.nsgportal.org/)).
-
-
-<center>
-<img src="https://github.com/nucleuscub/pop_nsg_wiki/blob/master/docs/img/500px-NSG2.png" alt="drawing" width="500"/>
-</center>
-
-Once logged in, you may upload a **zipped file** containing 1) an EEGLAB script calling 2) one or more data files by name (they should be in or under the same folder as the script). Then click on the "Data" tab and select "Upload data", then upload a file containing your script and data.
+Start by login into the NSG portal. Once logged in, you may upload a **zipped file** containing 1) an EEGLAB script calling 2) one or more data files by name (they should be in or under the same folder as the script). Then click on the "Data" tab and select "Upload data", then upload a file containing your script and data.
 
 <center>
 <img src="https://github.com/nucleuscub/pop_nsg_wiki/blob/master/docs/img/500px-NSG3.png" alt="drawing" width="500"/>
