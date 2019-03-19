@@ -1,4 +1,4 @@
-The first step to using the Open EEGLAB Portal is to create an NSG account (HERE https://www.nsgportal.org/gest/reg.php) (or by clicking on "Register account" on the NSG home page).
+The first step to using the Open EEGLAB Portal is to create an NSG account [HERE](https://www.nsgportal.org/gest/reg.php) (or by clicking on "Register account" on the NSG home page).
 
 <center>
 <img src="https://github.com/nucleuscub/pop_nsg_wiki/blob/master/docs/img/500px-NSG11.png" alt="drawing" width="500"/>
