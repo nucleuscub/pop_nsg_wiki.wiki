@@ -1,1 +1,12 @@
-Here we describe the process of registering in NSG and obtaining the credentials to allow you to submit a task to NSG.
+The first step to using the Open EEGLAB Portal is to create an NSG account (HERE https://www.nsgportal.org/gest/reg.php) (or by clicking on "Register account" on the NSG home page).
+
+<center>
+<img src="https://github.com/nucleuscub/pop_nsg_wiki/blob/master/docs/img/500px-NSG11.png" alt="drawing" width="500"/>
+</center>
+
+After your account is approved by the NSG team (typically within 2 days), the second step is to enter your NSG user credentials HERE (else select, "Access NSG portal" on the [NSG home page](http://www.nsgportal.org/)).
+
+
+<center>
+<img src="https://github.com/nucleuscub/pop_nsg_wiki/blob/master/docs/img/500px-NSG2.png" alt="drawing" width="500"/>
+</center>
