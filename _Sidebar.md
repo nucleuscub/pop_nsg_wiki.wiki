@@ -5,7 +5,7 @@
 * [Using the Open EEGLAB Portal](Using-the-Open-EEGLAB-Portal)
 # EEGLAB plug in to NSG
 * [Using EEGLAB plug in GUI to NSG](Using-EEGLAB-plug-in-to-NSG)
-* [EEGLAB command line tools to NSG](Using-EEGLAB-plug-in-to-NSG)
+* [EEGLAB command line tools to NSG](EEGLAB-command-line-tools-to-RESTful-interface)
 # Demos
 * [List of Demos](#Demos)
 * [Demo 1: Creating and managing a job from pop_nsg GUI](Creating-and-managing-a-job-from-pop_nsg-GUI)
